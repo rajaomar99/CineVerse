@@ -1,0 +1,42 @@
+.search-page {
+  padding: 2rem 1rem;
+}
+
+.search-results-title {
+  color: #f87171;
+  margin-bottom: 1.5rem;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.search-grid .movie-box {
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.search-grid .movie-box img {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
+.search-grid .movie-name {
+  padding: 0.75rem;
+  color: #f87171;
+}
+
+.search-no-results {
+  color: #94a3b8;
+  padding: 2rem;
+}
+
+.search-loading {
+  text-align: center;
+  padding: 3rem;
+  color: white;
+}

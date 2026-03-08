@@ -1,0 +1,138 @@
+.home {
+  min-height: 100vh;
+}
+
+.section1 {
+  position: relative;
+  min-height: 60vh;
+  /* Background set inline in component to avoid webpack resolution */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.main-texts {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  max-width: 700px;
+}
+
+.text1 {
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+.text1 span {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.text2 {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  margin: 0.5rem 0;
+}
+
+.text3 {
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.readmore {
+  background: #dc2626;
+  border: none;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  font-family: 'Rowdies', sans-serif;
+  cursor: pointer;
+}
+
+.readmore:hover {
+  background: #b91c1c;
+}
+
+.section2-wrapper {
+  max-width: 95vw;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.section-title {
+  color: white;
+  font-family: 'Rowdies', sans-serif;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  margin-bottom: 1rem;
+  text-decoration: underline;
+  text-decoration-color: #dc2626;
+  text-underline-offset: 4px;
+}
+
+.section2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.movie-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.movie-box {
+  width: 100%;
+  max-width: 280px;
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.movie-box:hover {
+  transform: translateY(-4px);
+}
+
+.movie-box img {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
+.movie-name {
+  padding: 0.75rem;
+  text-align: center;
+  color: #f87171;
+  font-weight: 600;
+}
+
+.duration {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  padding-bottom: 0.75rem;
+}
+
+.home-loading,
+.home-error {
+  text-align: center;
+  padding: 3rem;
+  color: white;
+}
+
+.home-error {
+  color: #f87171;
+}

@@ -1,0 +1,35 @@
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  color: white;
+  line-height: 1.7;
+}
+
+.about-container h1 {
+  color: #f87171;
+  margin-bottom: 1rem;
+}
+
+.about-container h2 {
+  color: #f87171;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.highlight {
+  color: #f87171;
+}
+
+.about-container ul {
+  padding-left: 1.5rem;
+}
+
+.about-container li {
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 640px) {
+  .about-container {
+    padding: 1.5rem 0.75rem;
+  }
+}

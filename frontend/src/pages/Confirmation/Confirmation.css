@@ -1,0 +1,65 @@
+.confirmation-outer-box {
+  font-size: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: 'Rowdies', sans-serif;
+  padding: 2rem 1rem;
+  min-height: 50vh;
+  gap: 1.5rem;
+}
+
+.success-heading {
+  text-decoration: underline;
+  text-decoration-color: #dc2626;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+.confirmation-inner-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.seats-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.finish-button {
+  border: none;
+  border-radius: 8px;
+  background-color: #dc2626;
+  font-family: 'Rowdies', sans-serif;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+}
+
+.finish-button:hover {
+  background-color: #b91c1c;
+}
+
+.seat-num-box {
+  background-color: #dc2626;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+}
+
+.confirmation-loading,
+.confirmation-error {
+  text-align: center;
+  padding: 3rem;
+  color: white;
+}
+
+.confirmation-error {
+  color: #f87171;
+}

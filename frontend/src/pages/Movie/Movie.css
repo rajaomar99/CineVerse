@@ -1,0 +1,218 @@
+.movie-container {
+  color: white;
+}
+
+.sec1 {
+  max-width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.sec1 img {
+  border: 4px solid white;
+  border-radius: 12px;
+  max-height: 60vh;
+  width: auto;
+}
+
+.sec2 {
+  max-width: 90vw;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem 1rem;
+}
+
+.description {
+  max-width: 100%;
+  line-height: 1.6;
+}
+
+.sec2 .heading {
+  color: #f87171;
+}
+
+.sec3 {
+  max-width: 90vw;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.sec3 h3 {
+  color: #f87171;
+  margin-bottom: 1rem;
+}
+
+.timings {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.showtime-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem;
+  background: rgba(30, 41, 59, 0.6);
+  border-radius: 8px;
+}
+
+.time-box {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  text-decoration: none;
+}
+
+.time-box:hover {
+  background: #b91c1c;
+}
+
+.date {
+  color: #94a3b8;
+}
+
+.ticket-price {
+  color: #22c55e;
+}
+
+.noshow-box {
+  padding: 1rem;
+  border: 2px solid #334155;
+  border-radius: 8px;
+}
+
+.trailer-button {
+  display: inline-block;
+  background: #dc2626;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.trailer-button:hover {
+  background: #b91c1c;
+}
+
+.reviews-container {
+  max-width: 90vw;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.reviews-container h2 {
+  color: #f87171;
+  margin-bottom: 1rem;
+}
+
+.new-review {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.new-review textarea {
+  max-width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: #1e293b;
+  color: white;
+  font-family: inherit;
+}
+
+.new-review button {
+  width: fit-content;
+  padding: 0.5rem 1rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.new-review button:hover {
+  background: #b91c1c;
+}
+
+.review-msg {
+  font-size: 0.9rem;
+  color: #22c55e;
+}
+
+.review-box {
+  padding: 1rem 0;
+  border-bottom: 1px solid #334155;
+  position: relative;
+}
+
+.rev-user-name {
+  background: #dc2626;
+  width: fit-content;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.rev-time {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.rev-text {
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+}
+
+.review-box .delete-button {
+  position: absolute;
+  top: 1rem;
+  right: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #94a3b8;
+}
+
+.review-box .delete-button:hover {
+  color: #f87171;
+}
+
+.no-reviews {
+  padding: 1rem;
+}
+
+.movie-loading,
+.movie-error {
+  text-align: center;
+  padding: 3rem;
+  color: white;
+}
+
+.movie-error {
+  color: #f87171;
+}
+
+@media (max-width: 640px) {
+  .sec1 {
+    flex-direction: column;
+  }
+
+  .showtime-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

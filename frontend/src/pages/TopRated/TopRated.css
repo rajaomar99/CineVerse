@@ -1,0 +1,69 @@
+.toprated-outer {
+  padding: 2rem 1rem;
+}
+
+.toprated-title {
+  color: #f87171;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.toprated-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.toprated-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.toprated-box {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.toprated-box::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent 50%);
+  z-index: 1;
+}
+
+.toprated-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.toprated-box .details {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.5rem;
+  color: white;
+  z-index: 2;
+}
+
+.toprated-box .details div {
+  margin: 0.25rem 0;
+}
+
+.toprated-loading,
+.toprated-error,
+.toprated-empty {
+  text-align: center;
+  padding: 3rem;
+  color: white;
+}
+
+.toprated-error {
+  color: #f87171;
+}
